@@ -1,0 +1,37 @@
+{
+  "reviewed": [
+    {
+      "stream": "output/final/title_card_universal_1080p.mp4",
+      "sha256": "4d9055decb70032cc7fab5bad9acbfa50afd534c1a07300ac72bd2e9705017e3",
+      "events": [
+        [
+          1166,
+          372,
+          132,
+          4,
+          3
+        ]
+      ],
+      "review": "Lit cloud beside a moving spark in the lightning shot. Gradient and neighboring frames checked against the master. No rectangular bloom artifact visible.",
+      "crop": "analysis/universal_highlights.jpg"
+    },
+    {
+      "stream": "output/preview/preview_720p.mp4",
+      "sha256": "eb839d846650b4f6144313d8a4f732353542b1b5f69e629a40f5ce5fda0a18b6",
+      "events": [
+        [
+          1165,
+          370,
+          130,
+          7,
+          4
+        ]
+      ],
+      "review": "Lit cloud beside a moving spark in the lightning shot. Gradient and neighboring frames checked against the master. No rectangular bloom artifact visible.",
+      "crop": "analysis/preview_highlights.jpg"
+    }
+  ],
+  "comparison": "analysis/paired_highlights.jpg",
+  "frame": 1166,
+  "mean_absolute_8bit_channel_difference": 2.234358
+}

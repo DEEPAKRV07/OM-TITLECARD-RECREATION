@@ -1,0 +1,32 @@
+# Generated renders and temporary caches
+**/cache/
+**/logs/
+**/__pycache__/
+**/output/preview/
+**/output/final/stills/
+
+# Local-only source captures and archives
+InShot_20261218_132029585.mp4
+backups/
+
+# Blender autosaves and OS metadata
+**/*.blend1
+**/*.blend2
+Thumbs.db
+.DS_Store
+
+# User requested no image files in GitHub
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Historical versions keep code and documentation only. V3 owns the deliverables.
+title_card_project/output/
+title_card_project/blender_project/
+title_card_v1/**/output/
+title_card_v1/**/blender_project/
+title_card_v1/**/assets/audio/
+title_card_v2/output/
+title_card_v2/blender_project/
+title_card_v2/assets/audio/

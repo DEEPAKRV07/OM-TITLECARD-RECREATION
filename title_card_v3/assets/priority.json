@@ -1,0 +1,44 @@
+{
+  "seat": {
+    "name": "Gemini_Generated_Image_2616289ad47bc6f7 (1).png",
+    "hash": "9fe2bc8590cf3491b50c28d4d6e6a6ce2b8da1c0cb31c111ca814f16089115c2",
+    "pose": "seated on steps",
+    "source_match": true
+  },
+  "shade": {
+    "name": "Gemini_Generated_Image_2616289ad47bc6f7 (2).png",
+    "hash": "c10a488496c4acc31bbd13f11ab776f7c1104a351f81b3cf780e0d712569fcd5",
+    "pose": "adjusting sunglasses",
+    "source_match": true
+  },
+  "hand": {
+    "name": "Gemini_Generated_Image_2616289ad47bc6f7.png",
+    "hash": "8073605e153b72ab520cd0df10cce8dc023dd04ba4fe8c82016255e1f8b50376",
+    "pose": "hand behind neck",
+    "source_match": true
+  },
+  "calm": {
+    "name": "Gemini_Generated_Image_333ece447251568d.png",
+    "hash": "845627130969e98e95b64f1cbe4d3c0f9fd32412dde6feb987fc61cdbb0864fc",
+    "pose": "frontal shirt",
+    "source_match": true
+  },
+  "suit": {
+    "name": "Gemini_Generated_Image_b3cef7e2f6f6aacb.png",
+    "hash": "f2786573d9769644142f62b3144420b9d92e336d1ce21ea18bf8da5c552569c3",
+    "pose": "leather jacket left",
+    "source_match": true
+  },
+  "hero": {
+    "name": "Gemini_Generated_Image_e9c695a810452a49.png",
+    "hash": "57ddaaa7e59aaad7b360c1a149fa84a189f7ac4d99d5632fa2bc7bfdee86fb72",
+    "pose": "full body profile hero",
+    "source_match": true
+  },
+  "shoulder": {
+    "name": "Gemini_Generated_Image_c8722430357cd15f.png",
+    "hash": "c60da999b9df00866d93e346ec73d7217f896959d03bd550c0fe06ea304cf1e2",
+    "pose": "sunglasses and shoulder pose",
+    "source_match": true
+  }
+}

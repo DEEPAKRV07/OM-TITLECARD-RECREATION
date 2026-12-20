@@ -1,0 +1,240 @@
+{
+  "seat": {
+    "source": "Gemini_Generated_Image_2616289ad47bc6f7 (1).png",
+    "uv": [
+      0.4374501992031874,
+      0.13961708394698086
+    ],
+    "radius": 0.19418758256274768,
+    "aspect": 0.5544918998527246,
+    "px": [
+      757,
+      1358
+    ],
+    "crop": [
+      966,
+      117,
+      1723,
+      1475
+    ],
+    "role": "seated on steps",
+    "source_sha256": "9fe2bc8590cf3491b50c28d4d6e6a6ce2b8da1c0cb31c111ca814f16089115c2",
+    "origin": [
+      -2,
+      0
+    ],
+    "upper": [
+      757,
+      1358
+    ],
+    "size": [
+      753,
+      1358
+    ],
+    "upper_height": 1.0
+  },
+  "shade": {
+    "source": "Gemini_Generated_Image_2616289ad47bc6f7 (2).png",
+    "uv": [
+      0.668409090909091,
+      0.1298809523809524
+    ],
+    "radius": 0.3040723981900453,
+    "aspect": 0.2619047619047619,
+    "px": [
+      884,
+      1364
+    ],
+    "crop": [
+      829,
+      76,
+      1713,
+      1440
+    ],
+    "role": "adjusting sunglasses",
+    "source_sha256": "c10a488496c4acc31bbd13f11ab776f7c1104a351f81b3cf780e0d712569fcd5",
+    "origin": [
+      -2,
+      0
+    ],
+    "upper": [
+      884,
+      1364
+    ],
+    "size": [
+      880,
+      3360
+    ],
+    "upper_height": 0.40595238095238095
+  },
+  "hand": {
+    "source": "Gemini_Generated_Image_2616289ad47bc6f7.png",
+    "uv": [
+      0.4989130434782608,
+      0.08246930422919509
+    ],
+    "radius": 0.17436823104693142,
+    "aspect": 0.3765347885402456,
+    "px": [
+      1108,
+      1384
+    ],
+    "crop": [
+      732,
+      48,
+      1840,
+      1432
+    ],
+    "role": "hand behind neck",
+    "source_sha256": "8073605e153b72ab520cd0df10cce8dc023dd04ba4fe8c82016255e1f8b50376",
+    "origin": [
+      -2,
+      0
+    ],
+    "upper": [
+      1108,
+      1384
+    ],
+    "size": [
+      1104,
+      2932
+    ],
+    "upper_height": 0.47203274215552526
+  },
+  "calm": {
+    "source": "Gemini_Generated_Image_333ece447251568d.png",
+    "uv": [
+      0.5973589435774309,
+      0.09099526066350712
+    ],
+    "radius": 0.20192307692307693,
+    "aspect": 0.3036820998906307,
+    "px": [
+      832,
+      1333
+    ],
+    "crop": [
+      891,
+      99,
+      1723,
+      1432
+    ],
+    "role": "frontal shirt",
+    "source_sha256": "845627130969e98e95b64f1cbe4d3c0f9fd32412dde6feb987fc61cdbb0864fc",
+    "origin": [
+      3,
+      0
+    ],
+    "upper": [
+      832,
+      1333
+    ],
+    "size": [
+      833,
+      2743
+    ],
+    "upper_height": 0.4859642726941305
+  },
+  "suit": {
+    "source": "Gemini_Generated_Image_b3cef7e2f6f6aacb.png",
+    "uv": [
+      0.33209700427960054,
+      0.1020249892287807
+    ],
+    "radius": 0.24668674698795182,
+    "aspect": 0.3020249892287807,
+    "px": [
+      664,
+      1330
+    ],
+    "crop": [
+      1042,
+      95,
+      1706,
+      1425
+    ],
+    "role": "leather jacket left",
+    "source_sha256": "f2786573d9769644142f62b3144420b9d92e336d1ce21ea18bf8da5c552569c3",
+    "origin": [
+      11,
+      0
+    ],
+    "upper": [
+      664,
+      1330
+    ],
+    "size": [
+      701,
+      2321
+    ],
+    "upper_height": 0.5730288668677295
+  },
+  "tower": {
+    "source": "Gemini_Generated_Image_e9c695a810452a49.png",
+    "uv": [
+      0.5764492753623189,
+      0.07231884057971015
+    ],
+    "radius": 0.181294964028777,
+    "aspect": 0.4,
+    "px": [
+      556,
+      1380
+    ],
+    "crop": [
+      1036,
+      106,
+      1592,
+      1486
+    ],
+    "role": "full body profile hero",
+    "source_sha256": "57ddaaa7e59aaad7b360c1a149fa84a189f7ac4d99d5632fa2bc7bfdee86fb72",
+    "origin": [
+      -2,
+      0
+    ],
+    "upper": [
+      556,
+      1380
+    ],
+    "size": [
+      552,
+      1380
+    ],
+    "upper_height": 1.0
+  },
+  "shoulder": {
+    "source": "Gemini_Generated_Image_c8722430357cd15f.png",
+    "uv": [
+      0.39796766743648965,
+      0.11017757847533632
+    ],
+    "radius": 0.174,
+    "aspect": 0.3883408071748879,
+    "px": [
+      880,
+      1396
+    ],
+    "crop": [
+      945,
+      109,
+      1825,
+      1505
+    ],
+    "role": "sunglasses and shoulder pose",
+    "source_sha256": "c60da999b9df00866d93e346ec73d7217f896959d03bd550c0fe06ea304cf1e2",
+    "origin": [
+      -10,
+      0
+    ],
+    "upper": [
+      880,
+      1396
+    ],
+    "size": [
+      866,
+      2230
+    ],
+    "upper_height": 0.6260089686098654
+  }
+}

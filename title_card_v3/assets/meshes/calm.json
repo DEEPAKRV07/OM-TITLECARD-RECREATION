@@ -1,0 +1,14 @@
+{
+  "closed": true,
+  "consistent_normals": true,
+  "normalized_volume": 0.01814,
+  "dimensions": [
+    0.3146,
+    0.22,
+    1.0053
+  ],
+  "triangles": 379320,
+  "vertices": 189652,
+  "height_factor": 0.9420318534077701,
+  "genus": 5
+}
