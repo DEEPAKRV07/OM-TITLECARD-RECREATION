@@ -1,0 +1,819 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "mime_codec_string": "avc1.640028",
+      "width": 1920,
+      "height": 804,
+      "coded_width": 1920,
+      "coded_height": 804,
+      "has_b_frames": 0,
+      "sample_aspect_ratio": "1014923:1014099",
+      "display_aspect_ratio": "455491:190582",
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "smpte170m",
+      "color_transfer": "smpte170m",
+      "color_primaries": "bt470bg",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "1000000/16667",
+      "avg_frame_rate": "596000000/9923333",
+      "time_base": "1/1000000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 29769999,
+      "duration": "29.769999",
+      "bit_rate": "21063176",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "1788",
+      "extradata_size": 39,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "mime_codec_string": "mp4a.40.2",
+      "sample_fmt": "fltp",
+      "sample_rate": "44100",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 90,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/44100",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 1313783,
+      "duration": "29.790998",
+      "bit_rate": "315765",
+      "nb_frames": "1284",
+      "extradata_size": 2,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler"
+      }
+    }
+  ],
+  "format": {
+    "filename": "D:\\OM-TITLE-CARD-IMAGES\\InShot_20261218_132029585.mp4",
+    "nb_streams": 2,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "29.790998",
+    "size": "79593493",
+    "bit_rate": "21373837",
+    "probe_score": 100,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavf58.76.100"
+    }
+  },
+  "audio": {
+    "peak": 0.2172504961490631,
+    "onsets": [
+      [
+        0.41,
+        0.13
+      ],
+      [
+        0.765,
+        0.12
+      ],
+      [
+        2.29,
+        0.16
+      ],
+      [
+        4.19,
+        0.17
+      ],
+      [
+        4.54,
+        0.16
+      ],
+      [
+        5.73,
+        0.12
+      ],
+      [
+        6.075,
+        0.16
+      ],
+      [
+        6.405,
+        0.14
+      ],
+      [
+        6.86,
+        0.14
+      ],
+      [
+        7.625,
+        1.0
+      ],
+      [
+        8.095,
+        0.62
+      ],
+      [
+        8.3,
+        0.3
+      ],
+      [
+        8.57,
+        0.61
+      ],
+      [
+        8.78,
+        0.2
+      ],
+      [
+        9.04,
+        0.58
+      ],
+      [
+        9.26,
+        0.2
+      ],
+      [
+        9.515,
+        0.68
+      ],
+      [
+        9.985,
+        0.6
+      ],
+      [
+        10.18,
+        0.23
+      ],
+      [
+        10.46,
+        0.67
+      ],
+      [
+        10.645,
+        0.16
+      ],
+      [
+        10.93,
+        0.6
+      ],
+      [
+        11.15,
+        0.2
+      ],
+      [
+        11.405,
+        0.7
+      ],
+      [
+        11.875,
+        0.6
+      ],
+      [
+        12.07,
+        0.22
+      ],
+      [
+        12.35,
+        0.62
+      ],
+      [
+        12.53,
+        0.17
+      ],
+      [
+        12.82,
+        0.59
+      ],
+      [
+        13.03,
+        0.23
+      ],
+      [
+        13.295,
+        0.7
+      ],
+      [
+        13.495,
+        0.16
+      ],
+      [
+        13.765,
+        0.59
+      ],
+      [
+        13.985,
+        0.2
+      ],
+      [
+        14.24,
+        0.6
+      ],
+      [
+        14.435,
+        0.18
+      ],
+      [
+        14.71,
+        0.61
+      ],
+      [
+        14.93,
+        0.24
+      ],
+      [
+        15.185,
+        0.6
+      ],
+      [
+        15.39,
+        0.23
+      ],
+      [
+        15.655,
+        0.49
+      ],
+      [
+        15.885,
+        0.25
+      ],
+      [
+        16.13,
+        0.54
+      ],
+      [
+        16.335,
+        0.19
+      ],
+      [
+        16.605,
+        0.46
+      ],
+      [
+        16.825,
+        0.2
+      ],
+      [
+        17.075,
+        0.63
+      ],
+      [
+        17.545,
+        0.47
+      ],
+      [
+        17.745,
+        0.22
+      ],
+      [
+        18.02,
+        0.51
+      ],
+      [
+        18.24,
+        0.18
+      ],
+      [
+        18.49,
+        0.56
+      ],
+      [
+        18.715,
+        0.23
+      ],
+      [
+        18.965,
+        0.61
+      ],
+      [
+        19.195,
+        0.22
+      ],
+      [
+        19.435,
+        0.55
+      ],
+      [
+        19.665,
+        0.24
+      ],
+      [
+        19.91,
+        0.57
+      ],
+      [
+        20.38,
+        0.54
+      ],
+      [
+        20.585,
+        0.18
+      ],
+      [
+        20.855,
+        0.59
+      ],
+      [
+        21.035,
+        0.21
+      ],
+      [
+        21.325,
+        0.51
+      ],
+      [
+        21.55,
+        0.24
+      ],
+      [
+        21.795,
+        0.19
+      ],
+      [
+        22.27,
+        0.25
+      ],
+      [
+        22.475,
+        0.2
+      ],
+      [
+        22.745,
+        0.65
+      ],
+      [
+        23.02,
+        0.22
+      ],
+      [
+        23.215,
+        0.54
+      ],
+      [
+        23.46,
+        0.2
+      ],
+      [
+        23.685,
+        0.58
+      ],
+      [
+        23.995,
+        0.24
+      ],
+      [
+        24.16,
+        0.59
+      ],
+      [
+        24.38,
+        0.2
+      ],
+      [
+        24.635,
+        0.64
+      ],
+      [
+        24.83,
+        0.23
+      ],
+      [
+        25.105,
+        0.57
+      ],
+      [
+        25.3,
+        0.27
+      ],
+      [
+        25.575,
+        0.56
+      ],
+      [
+        25.81,
+        0.19
+      ],
+      [
+        26.05,
+        0.56
+      ],
+      [
+        26.275,
+        0.26
+      ],
+      [
+        26.525,
+        0.6
+      ],
+      [
+        26.995,
+        0.54
+      ],
+      [
+        27.215,
+        0.19
+      ],
+      [
+        27.47,
+        0.52
+      ],
+      [
+        27.94,
+        0.55
+      ],
+      [
+        28.165,
+        0.25
+      ]
+    ],
+    "bass": [
+      0.775,
+      1.695,
+      2.32,
+      2.645,
+      3.135,
+      3.565,
+      4.55,
+      5.47,
+      6.1,
+      6.425,
+      6.9,
+      7.705,
+      8.22,
+      8.65,
+      9.15,
+      9.615,
+      10.1,
+      10.545,
+      11.065,
+      11.485,
+      12.005,
+      12.455,
+      12.96,
+      13.4,
+      13.92,
+      14.325,
+      14.84,
+      15.265,
+      15.895,
+      16.215,
+      16.74,
+      17.16,
+      17.66,
+      18.105,
+      18.63,
+      19.05,
+      19.55,
+      20.0,
+      20.51,
+      20.94,
+      21.505,
+      22.83,
+      23.325,
+      23.775,
+      24.285,
+      24.79,
+      25.325,
+      25.665,
+      26.275,
+      26.605,
+      27.215,
+      27.72,
+      28.085
+    ]
+  },
+  "change_peaks_s": [
+    6.6668,
+    6.9335,
+    7.2001,
+    7.6002,
+    7.7668,
+    7.9335,
+    8.1002,
+    8.2668,
+    8.4335,
+    8.6002,
+    8.8335,
+    9.1002,
+    9.2669,
+    9.5669,
+    10.9002,
+    11.0669,
+    11.5002,
+    11.7002,
+    12.1669,
+    12.4669,
+    12.6669,
+    12.8669,
+    13.1669,
+    13.4003,
+    13.6003,
+    13.8003,
+    14.0003,
+    14.267,
+    14.5003,
+    14.8003,
+    15.0003,
+    15.167,
+    15.467,
+    15.7003,
+    15.9337,
+    16.1337,
+    16.3337,
+    16.567,
+    16.767,
+    17.0003,
+    17.167,
+    17.4003,
+    17.6004,
+    17.8004,
+    17.967,
+    18.1337,
+    18.3337,
+    18.5004,
+    18.7004,
+    19.0004,
+    19.3004,
+    19.6004,
+    22.1338,
+    22.4338,
+    22.6338,
+    22.9005,
+    23.0671,
+    23.2671,
+    26.4339
+  ],
+  "reference_shots": [
+    [
+      0,
+      1.833333,
+      "Λ",
+      "Locked at x=0.149, y=0.505, crimson individual flash with a dim ember halo, fades into pure black."
+    ],
+    [
+      1.833333,
+      3.766667,
+      "S",
+      "Locked at x=0.287, y=0.505, crimson individual flash with a dim ember halo, fades into pure black."
+    ],
+    [
+      3.766667,
+      5.6,
+      "U",
+      "Locked at x=0.429, y=0.505, crimson individual flash with a dim ember halo, fades into pure black."
+    ],
+    [
+      5.6,
+      5.9,
+      "R",
+      "Locked at x=0.574, y=0.505, crimson individual flash with a dim ember halo, fades into pure black."
+    ],
+    [
+      5.9,
+      6.1,
+      "Λ",
+      "Locked at x=0.714, y=0.505, crimson individual flash with a dim ember halo, fades into pure black."
+    ],
+    [
+      6.1,
+      6.6,
+      "N",
+      "Locked at x=0.857, y=0.505, crimson individual flash with a dim ember halo, fades into pure black."
+    ],
+    [
+      6.6,
+      7.6,
+      "Rise",
+      "Rapid vertical reveal from nearly black foreground rock through silver haze; edge silhouettes cross at different speeds."
+    ],
+    [
+      7.6,
+      9.5333,
+      "Horizon",
+      "White lightning flash behind a seated figure, gradual decay to charcoal. Low lateral dolly with shallow focus, ash drifting in backlight."
+    ],
+    [
+      9.5333,
+      12.4333,
+      "Sky",
+      "Tilt up through standing figures, tracking across the ridge under a smoky sky. Small distant fireworks and a drifting leaf."
+    ],
+    [
+      12.4333,
+      12.8333,
+      "Near pass",
+      "Fast approach past a seated figure. Shallow focus picks up the foreground, silver shoulder highlight."
+    ],
+    [
+      12.8333,
+      13.75,
+      "Trail",
+      "Track an angled luminous object over a layered valley. Narrow white trail, dark crowd below."
+    ],
+    [
+      13.75,
+      14.9333,
+      "Flare",
+      "Curving lateral move past a bright projectile, white smoke suspended against dark rocks."
+    ],
+    [
+      14.9333,
+      16.1667,
+      "Thunder",
+      "Brief overcast white pulse and changing perspective to a centered group. Dark foreground frames the horizon."
+    ],
+    [
+      16.1667,
+      16.3333,
+      "Insert I",
+      "Short side detail lit at the edge, sharp focus against black."
+    ],
+    [
+      16.3333,
+      16.9,
+      "Stance",
+      "Ease into front-facing wide stance. Pale haze behind shoulders, isolated sparks."
+    ],
+    [
+      16.9,
+      17.1667,
+      "Insert II",
+      "Fast dark metal detail, small narrow highlights."
+    ],
+    [
+      17.1667,
+      18.1333,
+      "Countermove",
+      "Lateral weave back past frontal figure. Silver light rises behind head."
+    ],
+    [
+      18.1333,
+      18.3333,
+      "Metal",
+      "Curved reflective detail under a short cool burst."
+    ],
+    [
+      18.3333,
+      18.7,
+      "Valley",
+      "Track to group in silhouette against grey sky and mist."
+    ],
+    [
+      18.7,
+      19.3,
+      "Strike",
+      "Bright lightning behind a perched figure. Silver outline blooms then falls away."
+    ],
+    [
+      19.3,
+      19.6,
+      "Macro",
+      "Very tight contrasting detail against black. Reinterpreted with diagonal rain on sunglasses."
+    ],
+    [
+      19.6,
+      22.1167,
+      "Canyon",
+      "Slow centered move between large flank silhouettes into deep black, minimal drifting dust."
+    ],
+    [
+      22.1167,
+      22.3333,
+      "Red onset",
+      "Dark red rises from horizon, sparkle intensifies, flank figures catch a hot edge."
+    ],
+    [
+      22.3333,
+      22.6333,
+      "Wipe",
+      "Branch lightning and a brilliant moving title edge in front of the storm."
+    ],
+    [
+      22.6333,
+      26.4333,
+      "Title",
+      "Rapid burst into slower pullback. Warm speculars on metal, giant central silhouette, gold sparks."
+    ],
+    [
+      26.4333,
+      28.4667,
+      "Tamil",
+      "Language change with gentle continued pullout, luminous edges and slow red cloud movement."
+    ],
+    [
+      28.4667,
+      29.4333,
+      "Fade",
+      "Decelerating drift, red and silver decay together to black."
+    ],
+    [
+      29.4333,
+      29.7833,
+      "Black",
+      "Hold black through audio tail."
+    ]
+  ],
+  "production_cues": {
+    "letters": [
+      0,
+      1.833333,
+      3.766667,
+      5.6,
+      5.9,
+      6.1
+    ],
+    "letter_end": [
+      1.588,
+      3.125,
+      5.15,
+      5.9,
+      6.1,
+      6.6
+    ],
+    "rise": 6.6,
+    "white": 7.625,
+    "sky": 9.515,
+    "glide": 12.82,
+    "flare": 13.765,
+    "stance": 15.185,
+    "macro": 18.965,
+    "canyon": 19.665,
+    "storm": 22.133333,
+    "drop": 22.745,
+    "swap": 26.433333,
+    "fade": 28.46,
+    "black": 29.45,
+    "end": 29.783333
+  },
+  "notes": "Nominal 60 Hz grid, estimated fine cuts to nearest source picture. See measurements.csv for decoder timestamps. Three short inserts are combined into a continuous glide and one sunglasses macro. The output uses the requested 40:17 canvas."
+}
