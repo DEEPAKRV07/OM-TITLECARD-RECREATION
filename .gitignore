@@ -30,3 +30,9 @@ title_card_v1/**/assets/audio/
 title_card_v2/output/
 title_card_v2/blender_project/
 title_card_v2/assets/audio/
+
+# Historical projects are preserved on archive/v1 and archive/v2.
+# Keep local copies without adding them back to main.
+/title_card_project/
+/title_card_v1/
+/title_card_v2/
